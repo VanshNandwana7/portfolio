@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vansh Portfolio</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ICON -->
+    <link rel="shortcut icon" href="assets/img/png_20221114_203051_0000.jpg" type="image/x-icon" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ---------------- PRELOADER ---------------- -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- ---------------- HEADER / NAV ---------------- -->
+    <header>
+        <h1>V.<span style="color:#00eaff;">Portfolio</span></h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ---------------- HERO SECTION ---------------- -->
+    <section class="hero" id="home">
+        <img src="assets/img/png_20221114_203051_0000.jpg" alt="Profile Photo" />
+
+        <div class="hero-text">
+            <h2>Hello, I'm <span>Vansh</span></h2>
+            <p>
+                A passionate big data and data science enthusiast, developer who loves creating interactive, modern, animated, and beautifully
+                designed web experiences. I blend clean UI with smooth animations to build websites that
+                feel alive.
+            </p>
+
+            <a class="btn" href="assets/img/576b63ac-2b2e-47fc-9bfe-ebef55beea4b.pdf" target="_blank">Download CV</a>
+        </div>
+    </section>
+
+    <!-- ---------------- ABOUT SECTION ---------------- -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-box reveal">
+            <p>
+                I'm a data science ,big data and also a creative front-end enthusiast skilled in building visually appealing and interactive
+                websites. I love animations, glassmorphism, modern gradients, and all things aesthetic.
+            </p>
+            <br>
+            <p>
+                I ensure every project I work on feels premium, accurate and user-friendly. I continuously improve my skills and explore new technologies to build
+                next-level web and data experiences.
+            </p>
+        </div>
+    </section>
+
+    <!-- ---------------- SKILLS SECTION ---------------- -->
+    <section id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="about-box reveal">
+            <div class="skill">
+                <div class="skill-name">BIG DATA</div>
+                <div class="skill-bar">
+                    <div class="skill-level" data-level="95"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">PYTHON</div>
+                <div class="skill-bar">
+                    <div class="skill-level" data-level="90"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Java</div>
+                <div class="skill-bar">
+                    <div class="skill-level" data-level="85"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">DATA SCIENCE</div>
+                <div class="skill-bar">
+                    <div class="skill-level" data-level="85"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ---------------- PROJECTS SECTION ---------------- -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-container">
+            <div class="project-card reveal">
+                <h3>Portfolio Website</h3>
+                <p>A modern portfolio built with glassmorphism, animations, and responsive design.</p>
+            </div>
+
+            <div class="project-card reveal">
+                <h3>BLOCKCHAIN based decentralised voting system</h3>
+                <p>A Simple but very unique and safe way to conduct elections online with full authenticity and safety</p>
+            </div>
+
+            <div class="project-card reveal">
+                <h3>SMART CAMPUS ERP PORTAL</h3>
+                <p>A university erp portal, which is a one stop for all your college related requirements useful for both students and college administration</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ---------------- CONTACT SECTION ---------------- -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form action="">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- ---------------- FOOTER ---------------- -->
+    <br><br>
+    <footer style="text-align:center; opacity:0.5; padding:20px;">
+        © 2025 Vansh Portfolio | Designed By VANSH_NANDWANA
+    </footer>
+
+    <!-- JS FILE -->
+    <script src="script.js"></script>
+</body>
+</html>
